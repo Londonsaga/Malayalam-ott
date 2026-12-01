@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-30T12:37:23Z",
-  "count": 15,
+  "updated": "2026-12-01T20:06:53Z",
+  "count": 17,
   "movies": [
+    {
+      "title": "Eko",
+      "platform": "Netflix",
+      "ottDate": "2026-12-31",
+      "genre": "",
+      "director": "",
+      "cast": "",
+      "desc": ""
+    },
+    {
+      "title": "Ithiri Neram",
+      "platform": "Prime Video",
+      "ottDate": "2026-12-31",
+      "genre": "",
+      "director": "",
+      "cast": "",
+      "desc": ""
+    },
     {
       "title": "Dominic and the Ladies' Purse",
       "platform": "ZEE5",
