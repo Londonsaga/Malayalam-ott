@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-31T09:58:08Z",
-  "count": 17,
+  "updated": "2027-01-01T10:28:02Z",
+  "count": 20,
   "movies": [
+    {
+      "title": "Sarvam Maya",
+      "platform": "JioHotstar",
+      "ottDate": "2027-01-30",
+      "genre": "",
+      "director": "",
+      "cast": "",
+      "desc": ""
+    },
+    {
+      "title": "Sheshippu",
+      "platform": "Sun NXT",
+      "ottDate": "2027-01-23",
+      "genre": "",
+      "director": "",
+      "cast": "",
+      "desc": ""
+    },
+    {
+      "title": "Kalamkaval",
+      "platform": "SonyLIV",
+      "ottDate": "2027-01-16",
+      "genre": "",
+      "director": "",
+      "cast": "",
+      "desc": ""
+    },
+    {
+      "title": "Bha Bha Ba",
+      "platform": "ZEE5",
+      "ottDate": "2027-01-16",
+      "genre": "",
+      "director": "",
+      "cast": "",
+      "desc": ""
+    },
+    {
+      "title": "Balti",
+      "platform": "Prime Video",
+      "ottDate": "2027-01-09",
+      "genre": "",
+      "director": "",
+      "cast": "",
+      "desc": ""
+    },
     {
       "title": "Eko",
       "platform": "Netflix",
@@ -132,24 +177,6 @@
       "title": "Checkmate",
       "platform": "ZEE5",
       "ottDate": "2026-10-02",
-      "genre": "",
-      "director": "",
-      "cast": "",
-      "desc": ""
-    },
-    {
-      "title": "Maine Pyar Kiya",
-      "platform": "Prime Video",
-      "ottDate": "2026-10-01",
-      "genre": "",
-      "director": "",
-      "cast": "",
-      "desc": ""
-    },
-    {
-      "title": "Saahasam",
-      "platform": "Sun NXT",
-      "ottDate": "2026-10-01",
       "genre": "",
       "director": "",
       "cast": "",
