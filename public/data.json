@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T10:28:02Z",
-  "count": 20,
+  "updated": "2027-01-02T09:44:46Z",
+  "count": 19,
   "movies": [
     {
       "title": "Sarvam Maya",
@@ -168,15 +168,6 @@
       "title": "Mehfil",
       "platform": "Sun NXT",
       "ottDate": "2026-10-10",
-      "genre": "",
-      "director": "",
-      "cast": "",
-      "desc": ""
-    },
-    {
-      "title": "Checkmate",
-      "platform": "ZEE5",
-      "ottDate": "2026-10-02",
       "genre": "",
       "director": "",
       "cast": "",
